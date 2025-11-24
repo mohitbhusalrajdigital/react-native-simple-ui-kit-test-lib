@@ -1,0 +1,32 @@
+{
+  "name": "react-native-simple-ui-kit-test-lib",
+  "version": "1.0.0",
+  "description": "Simple UI components for React Native",
+
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "react-native": "dist/index.js",
+  "types": "dist/index.d.ts",
+
+  "files": ["dist", "src"],
+
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --out-dir dist --clean",
+    "build:watch": "tsup src/index.ts --format cjs,esm --dts --out-dir dist --watch",
+    "prepare": "npm run build"
+  },
+
+  "peerDependencies": {
+    "react": ">=17",
+    "react-native": ">=0.64"
+  },
+
+  "devDependencies": {
+    "@types/react": "^19.2.6",
+    "@types/react-native": "^0.72.8",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  },
+
+  "license": "MIT"
+}
